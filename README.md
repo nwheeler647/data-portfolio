@@ -6,26 +6,29 @@ This data was obtained through Kaggle, a public platform where people can share 
 Dummy data with Multi Category Classification Problem”. This data has over 50,000 records, and contains several variables, all resembling real EMR.
 
 Variables
-Name: This column represents the name of the patient associated with the healthcare record.
-Age: The age of the patient at the time of admission, expressed in years.
-Gender: Indicates the gender of the patient, either "Male" or "Female."
-Medical Condition: This column specifies the primary medical condition or diagnosis associated with the patient, such as "Diabetes," "Hypertension," "Asthma," and more.
-Date of Admission: The date on which the patient was admitted to the healthcare facility.
-Insurance Provider: This column indicates the patient's insurance provider, which can be one of several options, including "Aetna," "Blue Cross," "Cigna," "UnitedHealthcare," and "Medicare."
-Billing Amount: The amount of money billed for the patient's healthcare services during their admission. This is expressed as a floating-point number.
-Room Number: The room number where the patient was accommodated during their admission.
-Admission Type: Specifies the type of admission, which can be "Emergency," "Elective," or "Urgent," reflecting the circumstances of the admission.
-Discharge Date: The date on which the patient was discharged from the healthcare facility, based on the admission date and a random number of days within a realistic range.
-Medication: Identifies a medication prescribed or administered to the patient during their admission. Examples include "Aspirin," "Ibuprofen," "Penicillin," "Paracetamol," and "Lipitor."
-Test Results: Describes the results of a medical test conducted during the patient's admission. Possible values include "Normal," "Abnormal," or "Inconclusive," indicating the outcome of the test.
+- Name: This column represents the name of the patient associated with the healthcare record.
+- Age: The age of the patient at the time of admission, expressed in years.
+- Gender: Indicates the gender of the patient, either "Male" or "Female."
+- Medical Condition: This column specifies the primary medical condition or diagnosis associated with the patient, such as "Diabetes," "Hypertension," "Asthma," and more.
+- Date of Admission: The date on which the patient was admitted to the healthcare facility.
+- Insurance Provider: This column indicates the patient's insurance provider, which can be one of several options, including "Aetna," "Blue Cross," "Cigna," "UnitedHealthcare," and "Medicare."
+- Billing Amount: The amount of money billed for the patient's healthcare services during their admission. This is expressed as a floating-point number.
+- Room Number: The room number where the patient was accommodated during their admission.
+- Admission Type: Specifies the type of admission, which can be "Emergency," "Elective," or "Urgent," reflecting the circumstances of the admission.
+- Discharge Date: The date on which the patient was discharged from the healthcare facility, based on the admission date and a random number of days within a realistic range.
+- Medication: Identifies a medication prescribed or administered to the patient during their admission. Examples include "Aspirin," "Ibuprofen," "Penicillin," "Paracetamol," and "Lipitor."
+- Test Results: Describes the results of a medical test conducted during the patient's admission. Possible values include "Normal," "Abnormal," or "Inconclusive," indicating the outcome of the test.
 
 Tools Used:
-- Microsoft Excel
+Microsoft Excel
+
 - Data cleaning
 - Text manipulation
 - Date calculations
 - Variable creation
+
 Power BI
+
 - Interactive dashboards
 - DAX measures
 - Calculated columns
